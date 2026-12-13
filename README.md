@@ -104,6 +104,7 @@ Systematic methods for identifying, evaluating, and integrating research evidenc
 - [LatteReview](https://pouriarouzrokh.github.io/LatteReview/) - An open-source multi-agent framework designed to automate systematic review workflows using large language models.
 - [MedSci Skills](https://github.com/Aperivue/medsci-skills) - Open-source MIT Claude Code skill suite for medical research and evidence synthesis: literature verification, PRISMA workflows, risk-of-bias auditing, and meta-analysis automation.
 - [EvidenceSynthesis](https://ohdsi.github.io/EvidenceSynthesis/) - Contains routines for combining causal effect estimates and study diagnostics across multiple data sites in a distributed study using meta-analysis.
+- [Meta-analysis Audit Toolkit](https://github.com/mingstoneqian/meta-analysis-audit-toolkit) - A Python CLI that reconciles PRISMA counts and checks effect-size confidence intervals and standard errors, heterogeneity, and risk-of-bias and GRADE tables, with Markdown and JSON audit reports.
 
 ## Visualization & Reporting
 
