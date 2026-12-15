@@ -164,6 +164,7 @@ Systematic methods for identifying, evaluating, and integrating research evidenc
 - [RoBMA](https://fbartos.github.io/RoBMA/) - Robust Bayesian meta-analysis using model-averaging to adjust for publication bias.
 - [metapsyTools](https://tools.metapsy.org) - Provides tools for preparing and analyzing meta-analytic datasets from the Metapsy psychotherapy databases, supporting effect size calculation and automated reporting.
 - [RTSA](https://cran.r-project.org/web/packages/RTSA/) - Trial Sequential Analysis for error control, calculating group sequential designs for meta-analysis to control type I and II errors.
+- [clinical-research-toolkit](https://github.com/kaider22/clinical-research-toolkit) - An open-source Python package and CLI implementing DerSimonian-Laird random-effects and fixed-effect meta-analysis, STARD diagnostic accuracy confidence intervals, and PRISMA 2020 protocol templates.
 
 ## Statistics
 
