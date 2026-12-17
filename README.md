@@ -57,7 +57,7 @@ Systematic methods for identifying, evaluating, and integrating research evidenc
 - [rayyanR](https://github.com/befriendabacterium/rayyanR) - An R package designed to process screening decisions exported from the Rayyan systematic review platform, structuring them for analysis and Prisma flow diagrams.
 - [RefRandomiser](https://refrandomiser.streamlit.app) - A Python-based data splitting tool developed to support double-screening processes in evidence synthesis.
 - [Trial2rev](https://github.com/evidence-surveillance/es3) - A system combining machine learning and crowd-sourcing to create a shared space for updating systematic reviews.
-- [ScienceEcosystem](https://github.com/ScienceEcosystem/ScienceEcosystem) - An open-source (AGPL-3.0) web platform with title/abstract and full-text screening of a reference library, exclusion reasons, keyword highlighting and a PRISMA 2020 flow diagram built from the screening decisions.
+- [ScienceEcosystem](https://github.com/ScienceEcosystem/ScienceEcosystem) - An open-source (AGPL-3.0) ecosystem for science built on OpenAlex; its reference library includes title/abstract and full-text screening with exclusion reasons, keyword highlighting and a PRISMA 2020 flow diagram built from the screening decisions.
 
 ## Data Extraction & Cleaning
 
